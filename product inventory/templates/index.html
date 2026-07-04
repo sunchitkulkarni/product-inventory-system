@@ -1,0 +1,22 @@
+<!DOCTYPE html><html><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Product Inventory System</title>
+<link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head><body>
+<div class="container">
+<h1>📦 Product Inventory System</h1>
+<label>Product ID</label><input id="pid">
+<label>Product Name</label><input id="pname">
+<label>Category</label>
+<select id="cat"><option>Electronics</option><option>Groceries</option><option>Clothing</option><option>Furniture</option><option>Other</option></select>
+<label>Quantity</label><input id="qty" type="number">
+<label>Price</label><input id="price" type="number" step="0.01">
+<label>Description</label><textarea id="desc"></textarea>
+<div>
+<button onclick="addProduct()">Add Product</button>
+<button onclick="deleteProduct()">Delete Product</button>
+<button onclick="viewProducts()">View Products</button>
+</div>
+<table id="tbl"><thead><tr><th>Select</th><th>ID</th><th>Name</th><th>Category</th><th>Qty</th><th>Price</th><th>Description</th></tr></thead><tbody></tbody></table>
+</div>
+<script src="{{ url_for('static', filename='script.js') }}"></script>
+</body></html>
